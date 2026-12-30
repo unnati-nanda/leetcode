@@ -13,7 +13,7 @@ public:
     ListNode* mergeInBetween(ListNode* list1, int a, int b, ListNode* list2) {
         int count = 0;
         ListNode* temp = list1;
-        ListNode* first = new ListNode(0);
+        ListNode* first =NULL;
         while (count < a - 1) {
             temp = temp->next;
             count++;
